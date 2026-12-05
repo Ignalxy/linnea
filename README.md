@@ -9,7 +9,7 @@ Linnea 是一套轻量、不绑格式的工程规范指引 Skill，用来让跨�
 ```text
 skills/
 └── linnea/
-    ├── SKILL.md                     # 总纲：两条前提、四条共通判断、四个场景的用法
+    ├── SKILL.md                     # 总纲：三条前提、四条共通判断、四个场景的用法
     └── references/
         ├── change-brief.md          # 跨模块方案与架构简报思路（按需读取）
         └── doc-lifecycle.md         # 现状文档、决策记录与临时方案的分流收尾思路（按需读取）
